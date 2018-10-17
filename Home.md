@@ -1,1 +1,10 @@
-Welcome to the dsp-training wiki!
+## Doje Student Project Training(DSP-Training)
+
+도제학생들이 수행할 실습과정을 기록 및 관리하고 지속적으로 리뷰하기위한 프로젝트 입니다.
+
+실제 업무에서 많이 사용되는 샘플기반의 실습과정을 수행
+
+### 공부내역
+- JSON 구조
+  - JSON 구조 및 사용이유에 대한 공부
+  - json 파일의 데이터를 읽어들여 원하는 구조로 데이터구조 포맷 변경
